@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Awareness</title>
+  <script src="script.js" defer></script>
+   <link rel="icon" type="image/x-icon" href="images/icon1.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #eaf4ff;
+      color: #0b2545;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 50px;
+      background: rgba(255, 255, 255, 0.15);
+      border-bottom: 1px solid rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-weight: 700;
+      color: #006494;
+      font-size: 1.1rem;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #0b2545;
+      font-size: small;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #0077b6;
+    }
+
+    .game-section {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .game-box {
+      background: #ffffff;
+      width: 90%;
+      max-width: 550px;
+      padding: 30px 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .game-box h1 {
+      color: #023e8a;
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+
+    .game-box p {
+      font-size: 16px;
+      color: #234a63;
+      margin-bottom: 25px;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px 22px;
+      border: none;
+      border-radius: 8px;
+      background: #0077b6;
+      color: #fff;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #005f89;
+    }
+
+    #nextBtn {
+      display: none;
+      background: #ffd700;
+      color: #000;
+      font-weight: 600;
+    }
+
+    #result {
+      margin-top: 15px;
+      font-weight: 600;
+      color: #023e8a;
+    }
+
+    footer {
+      background: #023e8a;
+      color: white;
+      text-align: center;
+      padding: 18px;
+      font-size: 0.9rem;
+      letter-spacing: 0.4px;
+      border-top: 2px solid #d6e9ff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">🔐 SafeNet</div>
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="Discover.html">Discover</a>
+      <a href="Game.html" style="color:#0077b6;">Game</a>
+      <a href="Info.html">Info</a>
+    </nav>
+  </header>
+
+  <!-- GAME SECTION -->
+  <section class="game-section">
+    <div class="game-box">
+      <h1>🕵️ Spot the Safe Choice!</h1>
+      <p id="question">Loading question...</p>
+      <div>
+        <button id="safeBtn" onclick="checkAnswer(true)">✅ Safe</button>
+        <button id="riskBtn" onclick="checkAnswer(false)">⚠️ Risky</button>
+      </div>
+      <button id="nextBtn" onclick="nextQuestion()">Next ➡️</button>
+      <p id="result"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 SafeNet | Be Safe with Your Information | Stay Safe Online
+  </footer>
+
+</body>
+</html>
